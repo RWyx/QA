@@ -9,7 +9,7 @@
 
 ## What was done by hand (Reece)
 
-- Wrote the scenarios in `data/scenarios.jsonl`, one at a time.
+- Wrote the scenarios in `data/scenarios.jsonl`, one at a time. Six of the 31 started from provided seed examples (one was later split into two); I wrote the other 24.
 - Made the policy decisions recorded in NOTES.md (e.g. 1.9–1.18).
 - Hand-labelled the 17 Communication replies, before any judge existed.
 - Decided which failure modes to report, and how to treat the S2 prompt problem.

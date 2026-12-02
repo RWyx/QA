@@ -1,0 +1,22 @@
+# Secrets
+.env
+
+# Editor local history (VS Code keeps .env backups here — can leak the key)
+.history/
+
+# Python
+__pycache__/
+*.pyc
+
+# Run outputs: ignored, except the runs that REPORT.md / NOTES.md cite as evidence
+trajectories.jsonl
+runs/*
+!runs/20261008T181023Z/
+!runs/20261008T184310Z/
+!runs/20261008T192408Z/
+!runs/20261008T202232Z/
+!runs/*/trajectories.jsonl
+report.html
+
+# macOS
+.DS_Store
